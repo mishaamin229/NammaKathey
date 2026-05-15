@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Kittur Rani Chennamma",
+    "district": "Belagavi",
+    "image": "kittur_rani_chennamma",
+    "mapQuery": "Kittur Rani Chennamma Statue Belagavi",
+    "storyEnglish": "Rani Chennamma was a brave queen who fought against British rule with courage.",
+    "storyKannada": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಬ್ರಿಟಿಷ್ ಆಡಳಿತದ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಧೈರ್ಯಶಾಲಿ ರಾಣಿ."
+  },
+  {
+    "name": "Sangolli Rayanna",
+    "district": "Belagavi",
+    "image": "sangolli_rayanna",
+    "mapQuery": "Sangolli Rayanna Circle Belagavi",
+    "storyEnglish": "Rayanna was a fearless freedom fighter from Karnataka.",
+    "storyKannada": "ರಾಯಣ್ಣ ಕರ್ನಾಟಕದ ಧೈರ್ಯಶಾಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ."
+  },
+
+  {
+    "name": "Nalwadi Krishnaraja Wodeyar",
+    "district": "Mysuru",
+    "image": "wodeyar",
+    "mapQuery": "Mysore Palace Mysuru",
+    "storyEnglish": "He was a great king who developed Mysuru city.",
+    "storyKannada": "ಅವರು ಮೈಸೂರು ನಗರವನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಮಹಾನ್ ರಾಜರಾಗಿದ್ದರು."
+  },
+
+  {
+    "name": "Rani Abbakka",
+    "district": "Bengaluru",
+    "image": "abbakka",
+    "mapQuery": "Rani Abbakka Statue Bengaluru",
+    "storyEnglish": "She was one of the earliest women freedom fighters of India.",
+    "storyKannada": "ಅವರು ಭಾರತದ ಮೊದಲ ಮಹಿಳಾ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರಲ್ಲಿ ಒಬ್ಬರು."
+  },
+
+  {
+    "name": "Kumaravyasa",
+    "district": "Dharwad",
+    "image": "kumaravyasa",
+    "mapQuery": "Kumaravyasa Memorial Dharwad",
+    "storyEnglish": "He was a famous Kannada poet who wrote Mahabharata in Kannada.",
+    "storyKannada": "ಅವರು ಕನ್ನಡದಲ್ಲಿ ಮಹಾಭಾರತವನ್ನು ಬರೆದ ಪ್ರಸಿದ್ಧ ಕವಿ."
+  },
+
+  {
+    "name": "Kuvempu",
+    "district": "Shivamogga",
+    "image": "kuvempu",
+    "mapQuery": "Kuvempu Memorial Shivamogga",
+    "storyEnglish": "Kuvempu was a great Kannada poet and Jnanpith award winner.",
+    "storyKannada": "ಕುವೆಂಪು ಮಹಾನ್ ಕನ್ನಡ ಕವಿ ಮತ್ತು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ವಿಜೇತರು."
+  },
+
+  {
+    "name": "Karnad Sadashiva Rao",
+    "district": "Mangaluru",
+    "image": "karnad",
+    "mapQuery": "Karnad Sadashiva Rao Memorial Mangaluru",
+    "storyEnglish": "He was a freedom fighter from coastal Karnataka.",
+    "storyKannada": "ಅವರು ಕರಾವಳಿ ಕರ್ನಾಟಕದ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರಾಗಿದ್ದರು."
+  },
+
+  {
+    "name": "Obavva",
+    "district": "Hassan",
+    "image": "obavva",
+    "mapQuery": "Chitradurga Obavva Kindi",
+    "storyEnglish": "Obavva is remembered for her bravery against invaders.",
+    "storyKannada": "ಒಬವ್ವ ತನ್ನ ಧೈರ್ಯಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧರಾಗಿದ್ದಾರೆ."
+  },
+
+  {
+    "name": "Queen Keladi Chennamma",
+    "district": "Shivamogga",
+    "image": "keladi",
+    "mapQuery": "Keladi Chennamma Temple Shivamogga",
+    "storyEnglish": "She was a powerful queen of Keladi kingdom.",
+    "storyKannada": "ಅವರು ಕೆಲದಿ ರಾಜ್ಯದ ಶಕ್ತಿಶಾಲಿ ರಾಣಿ ಆಗಿದ್ದರು."
+  },
+
+  {
+    "name": "Ullal Rani Abbakka",
+    "district": "Udupi",
+    "image": "abbakka",
+    "mapQuery": "Ullal Rani Abbakka Statue Udupi",
+    "storyEnglish": "She fought Portuguese invaders bravely.",
+    "storyKannada": "ಅವರು ಪೋರ್ಚುಗೀಸ್ ಆಕ್ರಮಣಕಾರರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು."
+  },
+
+  {
+    "name": "Krishnadevaraya",
+    "district": "Hampi",
+    "image": "krishnadevaraya",
+    "mapQuery": "Hampi Vijayanagara Empire",
+    "storyEnglish": "He was one of the greatest kings of Vijayanagara Empire.",
+    "storyKannada": "ಅವರು ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಮಹಾನ್ ರಾಜರಾಗಿದ್ದರು."
+  }
+]
